@@ -1,0 +1,75 @@
+{
+    "0": {
+        "username": "FantastIK Offers",
+        "email": "admin@postapocaliptik.hu",
+        "password": "$2y$12$ZnYfv9xrXusnv9zrmiFUgubUs9p8Evlx16udL6BeqapM6T0N0izuu",
+        "admin": true,
+        "purchases": {}
+    },
+    "1": {
+        "username": "GasMaskGabi",
+        "email": "gabi@survivors.com",
+        "password": "$2y$12$0g\/gmzC8ZvC.OBSU1G\/nmO1oFsbSKOPAHgFtE7LhsoT5KbIEyMwnO",
+        "admin": false,
+        "purchases": {
+            "0": {
+                "product": "LED Flashlight",
+                "quantity": 2,
+                "date": "2025-05-07"
+            }
+        }
+    },
+    "2": {
+        "username": "Armand",
+        "email": "armand@testuser.com",
+        "password": "$2y$12$w\/XrxYJBrX0zs\/PcD99vxeg0fM1D\/R5q4QIuZkPW6wIFYS8E2kmfu",
+        "admin": false,
+        "purchases": {}
+    },
+    "3": {
+        "username": "Lestina",
+        "email": "mniki014@gmail.com",
+        "password": "$2y$12$kgBVuvbaZnfBrbJPN84mpeE7.rdbMhvUdvdLQNA\/ZQhU1BL6g\/JUG",
+        "admin": false,
+        "purchases": {
+            "0": {
+                "product": "Hazmat Suit",
+                "quantity": 1,
+                "date": "2025-06-05"
+            },
+            "1": {
+                "product": "Solar Charger",
+                "quantity": 1,
+                "date": "2025-06-05"
+            }
+        }
+    },
+    "4": {
+        "username": "Mniki014",
+        "email": "mniki014@gmail.com",
+        "password": "$2y$12$4Ljvegbt9U5dHRQ1PEIOkOIxMsC0G.uNWnTM\/ZjL2Qy\/8UzTkcz16",
+        "admin": false,
+        "purchases": {
+            "0": {
+                "product": "Gas Mask",
+                "quantity": 1,
+                "date": "2025-06-06"
+            },
+            "1": {
+                "product": "First Aid Kit",
+                "quantity": 1,
+                "date": "2025-06-06"
+            },
+            "2": {
+                "product": "Solar Charger",
+                "quantity": 1,
+                "date": "2025-06-06"
+            },
+            "3": {
+                "product": "Gas Mask",
+                "quantity": 1,
+                "date": "2025-06-06"
+            }
+        }
+    }
+}
